@@ -1,5 +1,7 @@
 # Welcome to the CapsV3_JDBC wiki!
 
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mahesh_Babu_in_Spyder_%28cropped%29.jpg"/>
+
 Ghattamaneni Mahesh Babu (born 9 August 1975) is an Indian film actor, producer, media personality, and philanthropist. One of the highest paid Telugu film actors, Babu has appeared in more than 25 films, and won several accolades including, eight Nandi Awards, five Filmfare Awards, three CineMAA Awards, three South Indian International Movie Awards, and one International Indian Film Academy Award.[3][4] He also owns the production house G. Mahesh Babu Entertainment.
 
 ## Greatness of Mahesh Babu
