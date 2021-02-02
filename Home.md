@@ -1,6 +1,6 @@
 # Welcome to the CapsV3_JDBC wiki!
 
-<img src='https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiatvnews.com%2Fentertainment%2Fcelebrities%2Fmahesh-babu-urges-fans-to-avoid-social-gatherings-on-his-birthday-640301&psig=AOvVaw20x91cSrh9hAT8k5tFg6EA&ust=1612361546626000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIC7qf6wy-4CFQAAAAAdAAAAABAD' height='260' alt='Mahesh'/>
+<img src='https://www.google.com/search?q=mahesh+babu+images&rlz=1C1GCEA_enIN853IN853&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiz-725scvuAhVOSsAKHfGUBTUQ_AUoAXoECBcQAw&biw=1920&bih=912#imgrc=33idSw3N8K2-UM' height='260' alt='Mahesh'/>
 
 Ghattamaneni Mahesh Babu (born 9 August 1975) is an Indian film actor, producer, media personality, and philanthropist. One of the highest paid Telugu film actors, Babu has appeared in more than 25 films, and won several accolades including, eight Nandi Awards, five Filmfare Awards, three CineMAA Awards, three South Indian International Movie Awards, and one International Indian Film Academy Award.[3][4] He also owns the production house G. Mahesh Babu Entertainment.
 
